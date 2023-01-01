@@ -1,0 +1,20 @@
+{
+  "packages": {
+    ".": {
+      "release-type": "go",
+      "release-as": "1.49.0",
+      "bootstrap-sha": "22205c8d0db8bb78d7d6ae6ca7d59af8e8eb42a0",
+      "last-release-sha": "22205c8d0db8bb78d7d6ae6ca7d59af8e8eb42a0",
+      "changelog-sections": [
+        { "type": "feat", "section": "Features" },
+        { "type": "fix", "section": "Bug Fixes" },
+        { "type": "perf", "section": "Performance" },
+        { "type": "refactor", "section": "Refactoring" },
+        { "type": "docs", "section": "Documentation", "hidden": true },
+        { "type": "test", "section": "Tests", "hidden": true },
+        { "type": "chore", "section": "Miscellaneous", "hidden": true }
+      ]
+    }
+  },
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json"
+}
